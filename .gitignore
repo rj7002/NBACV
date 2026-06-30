@@ -1,0 +1,45 @@
+# Videos
+*.mp4
+*.avi
+*.mov
+raw/
+shot_frames/
+test_frames/
+
+# Model weights
+*.pt
+*.pth
+*.onnx
+yolo_runs/
+
+# Datasets
+dataset/
+"dataset_sampled 2"/
+dataset_sampled/
+yolo_dataset/
+yolo_dataset_shooting/
+NBA\ Shooting.v1i.coco/
+basketball-court-detection-2.coco/
+basketball-player-detection-3.coco/
+
+# Images
+*.jpg
+*.jpeg
+*.png
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+
+# macOS
+.DS_Store
+
+# Misc outputs
+out.mp4
+annotated.mp4
+tracked*.mp4
+test_trimmed.mp4
+predictions.json
+video_urls/
